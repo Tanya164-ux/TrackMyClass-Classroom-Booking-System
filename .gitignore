@@ -1,0 +1,12 @@
+.DS_Store
+.vscode/
+
+*.log
+
+a.out
+book
+book_cgi
+search
+search_cgi
+update
+update_cgi
